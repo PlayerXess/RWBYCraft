@@ -66,7 +66,7 @@ public class CrescentRose extends Item implements GeoItem {
 
         if (!level.isClientSide) {
             CrescentRoseModes current =
-                    stack.get(RWBYComponents.CRESCENT_ROSE_MODE);
+                    stack.get(RWBYComponents.CRESCENTROSEMODE);
 
             if (current == null) {
                 current = CrescentRoseModes.SCYTHE; // safety fallback
@@ -86,7 +86,7 @@ public class CrescentRose extends Item implements GeoItem {
             }
 
 
-            stack.set(RWBYComponents.CRESCENT_ROSE_MODE, next);
+            stack.set(RWBYComponents.CRESCENTROSEMODE, next);
 
             player.setNoActionTime(5);
         }

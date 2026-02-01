@@ -1,5 +1,5 @@
 [Architectury Transformer] Architectury Runtime 5.2.87
-[Architectury Transformer DEBUG] Closed File Systems for /home/playerxess/Projects/RWBYCraft/common/build/devlibs/RWBYCraft-common-0.0.1-dev.jar
+[Architectury Transformer DEBUG] Closed File Systems for /home/playerxess/IdeaProjects/RWBYCraft/common/build/devlibs/RWBYCraft-common-0.0.1-dev.jar
 [Architectury Transformer DEBUG] Preparing tiny remapper prepared transformer: dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Provided 111 classpath jar(s):
 [Architectury Transformer DEBUG]  - /home/playerxess/.gradle/caches/modules-2/files-2.1/dev.architectury/architectury-injectables/1.0.10/62db2a366d662606d1b23ad02ccc3212ed37ec3/architectury-injectables-1.0.10.jar
@@ -60,113 +60,138 @@
 [Architectury Transformer DEBUG]  - /home/playerxess/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl/3.3.3/29589b5f87ed335a6c7e7ee6a5775f81f97ecb84/lwjgl-3.3.3.jar
 [Architectury Transformer DEBUG]  - /home/playerxess/.gradle/caches/modules-2/files-2.1/org.lz4/lz4-java/1.8.0/4b986a99445e49ea5fbf5d149c4b63f6ed6c6780/lz4-java-1.8.0.jar
 [Architectury Transformer DEBUG]  - /home/playerxess/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-api/2.0.9/7cf2726fdcfbc8610f9a71fb3ed639871f315340/slf4j-api-2.0.9.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/minecraftMaven/net/minecraft/minecraft-merged-e8f813e4fa/1.21.1-loom.mappings.1_21_1.layered+hash.729439609-v2/minecraft-merged-e8f813e4fa-1.21.1-loom.mappings.1_21_1.layered+hash.729439609-v2.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-api-f213c3df/0.116.8+1.21.1/fabric-api-f213c3df-0.116.8+1.21.1.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/dev/architectury/architectury-fabric-f213c3df/13.0.8/architectury-fabric-f213c3df-13.0.8.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/software/bernie/geckolib/geckolib-fabric-1.21.1-f213c3df/4.8.3/geckolib-fabric-1.21.1-f213c3df-4.8.3.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-transfer-api-v1-f213c3df/5.4.3+c24bd99419/fabric-transfer-api-v1-f213c3df-5.4.3+c24bd99419.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-api-lookup-api-v1-f213c3df/1.6.71+b559734419/fabric-api-lookup-api-v1-f213c3df-1.6.71+b559734419.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-blockrenderlayer-v1-f213c3df/1.1.52+0af3f5a719/fabric-blockrenderlayer-v1-f213c3df-1.1.52+0af3f5a719.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-client-tags-api-v1-f213c3df/1.1.15+6573ed8c19/fabric-client-tags-api-v1-f213c3df-1.1.15+6573ed8c19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-command-api-v1-f213c3df/1.2.49+f71b366f19/fabric-command-api-v1-f213c3df-1.2.49+f71b366f19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-commands-v0-f213c3df/0.2.66+df3654b319/fabric-commands-v0-f213c3df-0.2.66+df3654b319.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-command-api-v2-f213c3df/2.2.28+6ced4dd919/fabric-command-api-v2-f213c3df-2.2.28+6ced4dd919.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-content-registries-v0-f213c3df/8.0.19+b559734419/fabric-content-registries-v0-f213c3df-8.0.19+b559734419.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-data-generation-api-v1-f213c3df/20.2.35+37516cd619/fabric-data-generation-api-v1-f213c3df-20.2.35+37516cd619.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-convention-tags-v1-f213c3df/2.1.6+7f945d5b19/fabric-convention-tags-v1-f213c3df-2.1.6+7f945d5b19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-convention-tags-v2-f213c3df/2.11.2+fa89716719/fabric-convention-tags-v2-f213c3df-2.11.2+fa89716719.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-data-attachment-api-v1-f213c3df/1.4.6+5b36e0f719/fabric-data-attachment-api-v1-f213c3df-1.4.6+5b36e0f719.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-entity-events-v1-f213c3df/1.8.0+2b27e0a419/fabric-entity-events-v1-f213c3df-1.8.0+2b27e0a419.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-events-interaction-v0-f213c3df/0.7.13+ba9dae0619/fabric-events-interaction-v0-f213c3df-0.7.13+ba9dae0619.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-gametest-api-v1-f213c3df/2.0.5+6fc22b9919/fabric-gametest-api-v1-f213c3df-2.0.5+6fc22b9919.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-item-api-v1-f213c3df/11.2.0+3b3cb2e819/fabric-item-api-v1-f213c3df-11.2.0+3b3cb2e819.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-item-group-api-v1-f213c3df/4.1.7+def88e3a19/fabric-item-group-api-v1-f213c3df-4.1.7+def88e3a19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-lifecycle-events-v1-f213c3df/2.6.0+0865547519/fabric-lifecycle-events-v1-f213c3df-2.6.0+0865547519.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-loot-api-v2-f213c3df/3.0.15+3f89f5a519/fabric-loot-api-v2-f213c3df-3.0.15+3f89f5a519.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-loot-api-v3-f213c3df/1.0.3+3f89f5a519/fabric-loot-api-v3-f213c3df-1.0.3+3f89f5a519.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-message-api-v1-f213c3df/6.0.14+8aaf3aca19/fabric-message-api-v1-f213c3df-6.0.14+8aaf3aca19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-model-loading-api-v1-f213c3df/2.1.0+b4d813fc19/fabric-model-loading-api-v1-f213c3df-2.1.0+b4d813fc19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-recipe-api-v1-f213c3df/5.0.15+2475392c19/fabric-recipe-api-v1-f213c3df-5.0.15+2475392c19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-screen-handler-api-v1-f213c3df/1.3.90+b559734419/fabric-screen-handler-api-v1-f213c3df-1.3.90+b559734419.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-registry-sync-v0-f213c3df/5.3.1+e3eddc2119/fabric-registry-sync-v0-f213c3df-5.3.1+e3eddc2119.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-networking-api-v1-f213c3df/4.3.0+c7469b2119/fabric-networking-api-v1-f213c3df-4.3.0+c7469b2119.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-object-builder-api-v1-f213c3df/15.2.1+40875a9319/fabric-object-builder-api-v1-f213c3df-15.2.1+40875a9319.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-particles-v1-f213c3df/4.0.2+6573ed8c19/fabric-particles-v1-f213c3df-4.0.2+6573ed8c19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-renderer-indigo-f213c3df/1.7.1+c705a49c19/fabric-renderer-indigo-f213c3df-1.7.1+c705a49c19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-renderer-api-v1-f213c3df/3.4.1+b4d813fc19/fabric-renderer-api-v1-f213c3df-3.4.1+b4d813fc19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-rendering-fluids-v1-f213c3df/3.1.6+1daea21519/fabric-rendering-fluids-v1-f213c3df-3.1.6+1daea21519.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-renderer-registries-v1-f213c3df/3.2.69+df3654b319/fabric-renderer-registries-v1-f213c3df-3.2.69+df3654b319.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-rendering-v0-f213c3df/1.1.72+df3654b319/fabric-rendering-v0-f213c3df-1.1.72+df3654b319.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-rendering-v1-f213c3df/5.1.0+ab4c25a019/fabric-rendering-v1-f213c3df-5.1.0+ab4c25a019.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-screen-api-v1-f213c3df/2.0.25+8b68f1c719/fabric-screen-api-v1-f213c3df-2.0.25+8b68f1c719.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-api-base-f213c3df/0.4.42+6573ed8c19/fabric-api-base-f213c3df-0.4.42+6573ed8c19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-biome-api-v1-f213c3df/13.0.31+d527f9fd19/fabric-biome-api-v1-f213c3df-13.0.31+d527f9fd19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-block-api-v1-f213c3df/1.1.0+0bc3503219/fabric-block-api-v1-f213c3df-1.1.0+0bc3503219.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-rendering-data-attachment-v1-f213c3df/0.3.49+73761d2e19/fabric-rendering-data-attachment-v1-f213c3df-0.3.49+73761d2e19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-block-view-api-v2-f213c3df/1.0.11+ebb2264e19/fabric-block-view-api-v2-f213c3df-1.0.11+ebb2264e19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-crash-report-info-v1-f213c3df/0.2.29+0af3f5a719/fabric-crash-report-info-v1-f213c3df-0.2.29+0af3f5a719.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-dimensions-v1-f213c3df/4.0.1+65213ef819/fabric-dimensions-v1-f213c3df-4.0.1+65213ef819.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-game-rule-api-v1-f213c3df/1.0.53+6ced4dd919/fabric-game-rule-api-v1-f213c3df-1.0.53+6ced4dd919.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-keybindings-v0-f213c3df/0.2.45+df3654b319/fabric-keybindings-v0-f213c3df-0.2.45+df3654b319.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-key-binding-api-v1-f213c3df/1.0.47+0af3f5a719/fabric-key-binding-api-v1-f213c3df-1.0.47+0af3f5a719.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-resource-conditions-api-v1-f213c3df/4.3.0+8dc279b119/fabric-resource-conditions-api-v1-f213c3df-4.3.0+8dc279b119.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-resource-loader-v0-f213c3df/1.3.1+5b5275af19/fabric-resource-loader-v0-f213c3df-1.3.1+5b5275af19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-sound-api-v1-f213c3df/1.0.23+6573ed8c19/fabric-sound-api-v1-f213c3df-1.0.23+6573ed8c19.jar
-[Architectury Transformer DEBUG]  - /home/playerxess/Projects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-transitive-access-wideners-v1-f213c3df/6.2.0+45b9699719/fabric-transitive-access-wideners-v1-f213c3df-6.2.0+45b9699719.jar
-[Architectury Transformer] Read classpath in 1.444 s
-[Architectury Transformer DEBUG] Closed File Systems for /home/playerxess/Projects/RWBYCraft/common/build/devlibs/RWBYCraft-common-0.0.1-dev.jar
-[Architectury Transformer DEBUG] Transforming 5 transformer(s) from /home/playerxess/Projects/RWBYCraft/common/build/devlibs/RWBYCraft-common-0.0.1-dev.jar to /tmp/6168314380538209407.jar: 
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.RuntimeMixinRefmapDetector@60285225
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.GenerateFakeFabricMod@7113b13f
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformExpectPlatform@45820e51
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.RemapInjectables@42d8062c
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformPlatformOnly@6043cd28
-[Architectury Transformer DEBUG] Transforming from /home/playerxess/Projects/RWBYCraft/common/build/devlibs/RWBYCraft-common-0.0.1-dev.jar to /tmp/6168314380538209407.jar with 5 transformer(s) on dev.architectury.transformer.handler.SimpleTransformerHandler
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/minecraftMaven/net/minecraft/minecraft-merged-e8f813e4fa/1.21.1-loom.mappings.1_21_1.layered+hash.729439609-v2/minecraft-merged-e8f813e4fa-1.21.1-loom.mappings.1_21_1.layered+hash.729439609-v2.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-api-f213c3df/0.116.8+1.21.1/fabric-api-f213c3df-0.116.8+1.21.1.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/dev/architectury/architectury-fabric-f213c3df/13.0.8/architectury-fabric-f213c3df-13.0.8.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/software/bernie/geckolib/geckolib-fabric-1.21.1-f213c3df/4.8.3/geckolib-fabric-1.21.1-f213c3df-4.8.3.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-transfer-api-v1-f213c3df/5.4.3+c24bd99419/fabric-transfer-api-v1-f213c3df-5.4.3+c24bd99419.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-api-lookup-api-v1-f213c3df/1.6.71+b559734419/fabric-api-lookup-api-v1-f213c3df-1.6.71+b559734419.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-blockrenderlayer-v1-f213c3df/1.1.52+0af3f5a719/fabric-blockrenderlayer-v1-f213c3df-1.1.52+0af3f5a719.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-client-tags-api-v1-f213c3df/1.1.15+6573ed8c19/fabric-client-tags-api-v1-f213c3df-1.1.15+6573ed8c19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-command-api-v1-f213c3df/1.2.49+f71b366f19/fabric-command-api-v1-f213c3df-1.2.49+f71b366f19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-commands-v0-f213c3df/0.2.66+df3654b319/fabric-commands-v0-f213c3df-0.2.66+df3654b319.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-command-api-v2-f213c3df/2.2.28+6ced4dd919/fabric-command-api-v2-f213c3df-2.2.28+6ced4dd919.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-content-registries-v0-f213c3df/8.0.19+b559734419/fabric-content-registries-v0-f213c3df-8.0.19+b559734419.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-data-generation-api-v1-f213c3df/20.2.35+37516cd619/fabric-data-generation-api-v1-f213c3df-20.2.35+37516cd619.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-convention-tags-v1-f213c3df/2.1.6+7f945d5b19/fabric-convention-tags-v1-f213c3df-2.1.6+7f945d5b19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-convention-tags-v2-f213c3df/2.11.2+fa89716719/fabric-convention-tags-v2-f213c3df-2.11.2+fa89716719.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-data-attachment-api-v1-f213c3df/1.4.6+5b36e0f719/fabric-data-attachment-api-v1-f213c3df-1.4.6+5b36e0f719.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-entity-events-v1-f213c3df/1.8.0+2b27e0a419/fabric-entity-events-v1-f213c3df-1.8.0+2b27e0a419.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-events-interaction-v0-f213c3df/0.7.13+ba9dae0619/fabric-events-interaction-v0-f213c3df-0.7.13+ba9dae0619.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-gametest-api-v1-f213c3df/2.0.5+6fc22b9919/fabric-gametest-api-v1-f213c3df-2.0.5+6fc22b9919.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-item-api-v1-f213c3df/11.2.0+3b3cb2e819/fabric-item-api-v1-f213c3df-11.2.0+3b3cb2e819.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-item-group-api-v1-f213c3df/4.1.7+def88e3a19/fabric-item-group-api-v1-f213c3df-4.1.7+def88e3a19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-lifecycle-events-v1-f213c3df/2.6.0+0865547519/fabric-lifecycle-events-v1-f213c3df-2.6.0+0865547519.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-loot-api-v2-f213c3df/3.0.15+3f89f5a519/fabric-loot-api-v2-f213c3df-3.0.15+3f89f5a519.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-loot-api-v3-f213c3df/1.0.3+3f89f5a519/fabric-loot-api-v3-f213c3df-1.0.3+3f89f5a519.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-message-api-v1-f213c3df/6.0.14+8aaf3aca19/fabric-message-api-v1-f213c3df-6.0.14+8aaf3aca19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-model-loading-api-v1-f213c3df/2.1.0+b4d813fc19/fabric-model-loading-api-v1-f213c3df-2.1.0+b4d813fc19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-recipe-api-v1-f213c3df/5.0.15+2475392c19/fabric-recipe-api-v1-f213c3df-5.0.15+2475392c19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-screen-handler-api-v1-f213c3df/1.3.90+b559734419/fabric-screen-handler-api-v1-f213c3df-1.3.90+b559734419.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-registry-sync-v0-f213c3df/5.3.1+e3eddc2119/fabric-registry-sync-v0-f213c3df-5.3.1+e3eddc2119.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-networking-api-v1-f213c3df/4.3.0+c7469b2119/fabric-networking-api-v1-f213c3df-4.3.0+c7469b2119.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-object-builder-api-v1-f213c3df/15.2.1+40875a9319/fabric-object-builder-api-v1-f213c3df-15.2.1+40875a9319.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-particles-v1-f213c3df/4.0.2+6573ed8c19/fabric-particles-v1-f213c3df-4.0.2+6573ed8c19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-renderer-indigo-f213c3df/1.7.1+c705a49c19/fabric-renderer-indigo-f213c3df-1.7.1+c705a49c19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-renderer-api-v1-f213c3df/3.4.1+b4d813fc19/fabric-renderer-api-v1-f213c3df-3.4.1+b4d813fc19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-rendering-fluids-v1-f213c3df/3.1.6+1daea21519/fabric-rendering-fluids-v1-f213c3df-3.1.6+1daea21519.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-renderer-registries-v1-f213c3df/3.2.69+df3654b319/fabric-renderer-registries-v1-f213c3df-3.2.69+df3654b319.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-rendering-v0-f213c3df/1.1.72+df3654b319/fabric-rendering-v0-f213c3df-1.1.72+df3654b319.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-rendering-v1-f213c3df/5.1.0+ab4c25a019/fabric-rendering-v1-f213c3df-5.1.0+ab4c25a019.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-screen-api-v1-f213c3df/2.0.25+8b68f1c719/fabric-screen-api-v1-f213c3df-2.0.25+8b68f1c719.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-api-base-f213c3df/0.4.42+6573ed8c19/fabric-api-base-f213c3df-0.4.42+6573ed8c19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-biome-api-v1-f213c3df/13.0.31+d527f9fd19/fabric-biome-api-v1-f213c3df-13.0.31+d527f9fd19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-block-api-v1-f213c3df/1.1.0+0bc3503219/fabric-block-api-v1-f213c3df-1.1.0+0bc3503219.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-rendering-data-attachment-v1-f213c3df/0.3.49+73761d2e19/fabric-rendering-data-attachment-v1-f213c3df-0.3.49+73761d2e19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-block-view-api-v2-f213c3df/1.0.11+ebb2264e19/fabric-block-view-api-v2-f213c3df-1.0.11+ebb2264e19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-crash-report-info-v1-f213c3df/0.2.29+0af3f5a719/fabric-crash-report-info-v1-f213c3df-0.2.29+0af3f5a719.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-dimensions-v1-f213c3df/4.0.1+65213ef819/fabric-dimensions-v1-f213c3df-4.0.1+65213ef819.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-game-rule-api-v1-f213c3df/1.0.53+6ced4dd919/fabric-game-rule-api-v1-f213c3df-1.0.53+6ced4dd919.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-keybindings-v0-f213c3df/0.2.45+df3654b319/fabric-keybindings-v0-f213c3df-0.2.45+df3654b319.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-key-binding-api-v1-f213c3df/1.0.47+0af3f5a719/fabric-key-binding-api-v1-f213c3df-1.0.47+0af3f5a719.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-resource-conditions-api-v1-f213c3df/4.3.0+8dc279b119/fabric-resource-conditions-api-v1-f213c3df-4.3.0+8dc279b119.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-resource-loader-v0-f213c3df/1.3.1+5b5275af19/fabric-resource-loader-v0-f213c3df-1.3.1+5b5275af19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-sound-api-v1-f213c3df/1.0.23+6573ed8c19/fabric-sound-api-v1-f213c3df-1.0.23+6573ed8c19.jar
+[Architectury Transformer DEBUG]  - /home/playerxess/IdeaProjects/RWBYCraft/.gradle/loom-cache/remapped_mods/remapped/net/fabricmc/fabric-api/fabric-transitive-access-wideners-v1-f213c3df/6.2.0+45b9699719/fabric-transitive-access-wideners-v1-f213c3df-6.2.0+45b9699719.jar
+[Architectury Transformer] Read classpath in 1.155 s
+[Architectury Transformer DEBUG] Closed File Systems for /home/playerxess/IdeaProjects/RWBYCraft/common/build/devlibs/RWBYCraft-common-0.0.1-dev.jar
+[Architectury Transformer DEBUG] Transforming 5 transformer(s) from /home/playerxess/IdeaProjects/RWBYCraft/common/build/devlibs/RWBYCraft-common-0.0.1-dev.jar to /tmp/10768753837125822779.jar: 
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.RuntimeMixinRefmapDetector@66d1af89
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.GenerateFakeFabricMod@8646db9
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformExpectPlatform@37374a5e
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.RemapInjectables@4671e53b
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformPlatformOnly@2db7a79b
+[Architectury Transformer DEBUG] Transforming from /home/playerxess/IdeaProjects/RWBYCraft/common/build/devlibs/RWBYCraft-common-0.0.1-dev.jar to /tmp/10768753837125822779.jar with 5 transformer(s) on dev.architectury.transformer.handler.SimpleTransformerHandler
 [Architectury Transformer DEBUG] Found class transformer
-[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/components/RWBYComponents with maxs=true frames=true
 [Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/RWBYCraft with maxs=true frames=true
-[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModel with maxs=true frames=true
-[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/components/RWBYComponents with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose$1 with maxs=true frames=true
 [Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseRenderer with maxs=true frames=true
 [Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModes with maxs=true frames=true
-[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose$1 with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModel with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/myrtenaster/MyrtenasterRenderer with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/myrtenaster/Myrtenaster$1 with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/myrtenaster/Myrtenaster with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/myrtenaster/MyrtenasterModel with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/embercelica/EmberCelica$1 with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/embercelica/EmberCelicaRenderer with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/embercelica/EmberCelicaModel with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/embercelica/EmberCelica with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/gambolshroud/GambolShroud$1 with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/gambolshroud/GambolShroudModel with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/gambolshroud/GambolShroud with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/gambolshroud/GambolShroudRenderer with maxs=true frames=true
 [Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/RWBYItems with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/custom/Dust with maxs=true frames=true
 [Architectury Transformer DEBUG] Checking whether /rwbycraft.mixins.json is a mixin config.
-[Architectury Transformer DEBUG] Closed File Systems for /tmp/6168314380538209407.jar
-[Architectury Transformer] Listening at /home/playerxess/Projects/RWBYCraft/common/build/devlibs/RWBYCraft-common-0.0.1-dev.jar
-[Architectury Transformer DEBUG] Temporary jar [/tmp/6168314380538209407.jar] contains packages: net.playerxess.rwbycraft.items, net.playerxess.rwbycraft, net.playerxess.rwbycraft.items.weapons.crescentrose, net.playerxess.rwbycraft.components
-[Architectury Transformer DEBUG] Closed File Systems for /home/playerxess/Projects/RWBYCraft/common/build/devlibs/RWBYCraft-common-0.0.1-dev.jar
-[Architectury Transformer DEBUG] Classpath entry [/home/playerxess/Projects/RWBYCraft/fabric/build/classes/java/main] contains packages: net.playerxess.rwbycraft.fabric.client, net.playerxess.rwbycraft.fabric
-[Architectury Transformer DEBUG] Classpath entry [/home/playerxess/Projects/RWBYCraft/fabric/build/resources/main] contains packages: 
+[Architectury Transformer DEBUG] Closed File Systems for /tmp/10768753837125822779.jar
+[Architectury Transformer] Listening at /home/playerxess/IdeaProjects/RWBYCraft/common/build/devlibs/RWBYCraft-common-0.0.1-dev.jar
+[Architectury Transformer DEBUG] Temporary jar [/tmp/10768753837125822779.jar] contains packages: net.playerxess.rwbycraft.items, net.playerxess.rwbycraft.items.weapons.embercelica, net.playerxess.rwbycraft, net.playerxess.rwbycraft.items.weapons.crescentrose, net.playerxess.rwbycraft.items.weapons.myrtenaster, net.playerxess.rwbycraft.items.weapons.gambolshroud, net.playerxess.rwbycraft.components, net.playerxess.rwbycraft.items.custom
+[Architectury Transformer DEBUG] Closed File Systems for /home/playerxess/IdeaProjects/RWBYCraft/common/build/devlibs/RWBYCraft-common-0.0.1-dev.jar
+[Architectury Transformer DEBUG] Classpath entry [/home/playerxess/IdeaProjects/RWBYCraft/fabric/build/classes/java/main] contains packages: net.playerxess.rwbycraft.fabric.client, net.playerxess.rwbycraft.fabric
+[Architectury Transformer DEBUG] Classpath entry [/home/playerxess/IdeaProjects/RWBYCraft/fabric/build/resources/main] contains packages: 
 [Architectury Transformer DEBUG] Transforming from net/playerxess/rwbycraft/RWBYCraft.class to net/playerxess/rwbycraft/RWBYCraft.class with 5 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/RWBYCraft with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/RWBYCraft in 1.090 ms
+[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/RWBYCraft in 809.7 μs
 [Architectury Transformer DEBUG] Transforming from net/playerxess/rwbycraft/items/RWBYItems.class to net/playerxess/rwbycraft/items/RWBYItems.class with 5 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/RWBYItems with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/RWBYItems in 870.0 μs
+[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/RWBYItems in 778.2 μs
 [Architectury Transformer DEBUG] Transforming from net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose.class to net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose.class with 5 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose in 2.708 ms
+[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose in 1.509 ms
+[Architectury Transformer DEBUG] Transforming from net/playerxess/rwbycraft/items/weapons/myrtenaster/Myrtenaster.class to net/playerxess/rwbycraft/items/weapons/myrtenaster/Myrtenaster.class with 5 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
+[Architectury Transformer DEBUG] Found class transformer
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/myrtenaster/Myrtenaster with maxs=true frames=true
+[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/myrtenaster/Myrtenaster in 438.5 μs
+[Architectury Transformer DEBUG] Transforming from net/playerxess/rwbycraft/items/weapons/gambolshroud/GambolShroud.class to net/playerxess/rwbycraft/items/weapons/gambolshroud/GambolShroud.class with 5 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
+[Architectury Transformer DEBUG] Found class transformer
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/gambolshroud/GambolShroud with maxs=true frames=true
+[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/gambolshroud/GambolShroud in 266.2 μs
+[Architectury Transformer DEBUG] Transforming from net/playerxess/rwbycraft/items/weapons/embercelica/EmberCelica.class to net/playerxess/rwbycraft/items/weapons/embercelica/EmberCelica.class with 5 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
+[Architectury Transformer DEBUG] Found class transformer
+[Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/embercelica/EmberCelica with maxs=true frames=true
+[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/embercelica/EmberCelica in 312.8 μs
 [Architectury Transformer DEBUG] Transforming from net/playerxess/rwbycraft/components/RWBYComponents.class to net/playerxess/rwbycraft/components/RWBYComponents.class with 5 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/components/RWBYComponents with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/components/RWBYComponents in 1.220 ms
+[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/components/RWBYComponents in 711.3 μs
 [Architectury Transformer DEBUG] Transforming from net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModes.class to net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModes.class with 5 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModes with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModes in 1.532 ms
+[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModes in 690.9 μs
 [Architectury Transformer DEBUG] Transforming from net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose$1.class to net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose$1.class with 5 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose$1 with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose$1 in 906.8 μs
+[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRose$1 in 1.042 ms
 [Architectury Transformer DEBUG] Transforming from net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseRenderer.class to net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseRenderer.class with 5 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseRenderer with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseRenderer in 301.0 μs
+[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseRenderer in 236.9 μs
 [Architectury Transformer DEBUG] Transforming from net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModel.class to net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModel.class with 5 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModel with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModel in 712.0 μs
+[Architectury Transformer DEBUG] Transformed net/playerxess/rwbycraft/items/weapons/crescentrose/CrescentRoseModel in 612.1 μs

@@ -1,1 +1,6 @@
 /give Player926 rwbycraft:crescentrose
+/give Player408
+/give Player408 rwbycraft:embercelica
+/give Player408 rwbycraft:gambolshroud
+/give Player53 rwbycraft:gambolshroud
+/give Player53 rwbycraft:myrtenaster

@@ -11,14 +11,14 @@ import java.util.function.UnaryOperator;
 
 public class RWBYComponents {
 
-    public static final DataComponentType<CrescentRoseModes> CRESCENT_ROSE_MODE =
-            register("crescent_rose_mode", builder -> builder
+    public static final DataComponentType<CrescentRoseModes> CRESCENTROSEMODE =
+            register("crescentrosemode", builder -> builder
                     .persistent(CrescentRoseModes.CODEC) // Saves to NBT/Disk
                     .networkSynchronized(CrescentRoseModes.STREAM_CODEC)); // Syncs to Client (Crucial for Animation!)
 
     // I corrected the name "coordinates" to "crescent_rose_mode" assuming that was a copy-paste error
     private static <T> DataComponentType<T> register(String name, UnaryOperator<DataComponentType.Builder<T>> builderOperator) {
-        return Registry.register(BuiltInRegistries.DATA_COMPONENT_TYPE, ResourceLocation.fromNamespaceAndPath(RWBYCraft.MOD_ID, name),
+        return Registry.register(BuiltInRegistries.DATA_COMPONENT_TYPE, ResourceLocation.fromNamespaceAndPath(RWBYCraft.MODID, name),
                 builderOperator.apply(DataComponentType.builder()).build());
     }
 

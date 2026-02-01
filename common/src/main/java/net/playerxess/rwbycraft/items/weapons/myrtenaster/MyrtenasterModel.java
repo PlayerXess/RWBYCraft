@@ -8,16 +8,16 @@ public class MyrtenasterModel extends GeoModel<Myrtenaster> {
 
     @Override
     public ResourceLocation getModelResource(Myrtenaster animatable) {
-        return ResourceLocation.fromNamespaceAndPath(RWBYCraft.MOD_ID, "geo/crescentrose.geo.json");
+        return ResourceLocation.fromNamespaceAndPath(RWBYCraft.MODID, "geo/crescentrose.geo.json");
     }
 
     @Override
     public ResourceLocation getTextureResource(Myrtenaster animatable) {
-        return ResourceLocation.fromNamespaceAndPath(RWBYCraft.MOD_ID, "textures/crescentrose.png");
+        return ResourceLocation.fromNamespaceAndPath(RWBYCraft.MODID, "textures/crescentrose.png");
     }
 
     @Override
     public ResourceLocation getAnimationResource(Myrtenaster animatable) {
-        return ResourceLocation.fromNamespaceAndPath(RWBYCraft.MOD_ID, "animations/crescentrose.animation.json");
+        return ResourceLocation.fromNamespaceAndPath(RWBYCraft.MODID, "animations/crescentrose.animation.json");
     }
 }
