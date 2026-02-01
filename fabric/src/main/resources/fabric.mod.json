@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "rwbycraft",
+  "version": "${version}",
+  "name": "RWBYCraft",
+  "description": "Bring Remnant To Minecraft!",
+  "authors": [
+    "PlayerXess",
+    "AstralThunder"
+  ],
+  "contact": {
+    "homepage": ""
+  },
+  "license": "MIT",
+  "icon": "assets/rwbycraft/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.playerxess.rwbycraft.fabric.RWBYCraftFabric"
+    ],
+    "client": [
+      "net.playerxess.rwbycraft.fabric.client.RWBYCraftFabricClient"
+    ]
+  },
+  "mixins": [
+    "rwbycraft.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "architectury": ">=13.0.8",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
